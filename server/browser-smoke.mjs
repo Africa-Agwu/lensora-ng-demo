@@ -1,0 +1,28 @@
+// Optional Chrome DevTools smoke check. Start Chrome with --remote-debugging-port=9333 first.
+import {writeFile,mkdir} from 'node:fs/promises';
+const pages=await fetch('http://127.0.0.1:9333/json').then(r=>r.json());
+const ws=new WebSocket(pages.find(p=>p.type==='page').webSocketDebuggerUrl);
+await new Promise(r=>ws.addEventListener('open',r,{once:true}));
+let id=0;const pending=new Map(),errors=[];
+ws.addEventListener('message',e=>{const m=JSON.parse(e.data);if(m.id){pending.get(m.id)?.(m);pending.delete(m.id);}if(m.method==='Runtime.exceptionThrown')errors.push(m.params.exceptionDetails.text);});
+const cdp=(method,params={})=>new Promise((resolve,reject)=>{const n=++id;pending.set(n,m=>m.error?reject(m.error):resolve(m.result));ws.send(JSON.stringify({id:n,method,params}));});
+const evaluate=async expression=>{const r=await cdp('Runtime.evaluate',{expression,returnByValue:true,awaitPromise:true});if(r.exceptionDetails)throw new Error(r.exceptionDetails.text);return r.result.value;};
+const pause=()=>new Promise(r=>setTimeout(r,450));
+const click=async label=>{if(!await evaluate('(()=>{const b=[...document.querySelectorAll("button")].find(b=>b.textContent.trim()==='+JSON.stringify(label)+');if(!b)return false;b.click();return true;})()'))throw new Error('Missing button '+label);await pause();};
+const fill=async(selector,value)=>{await evaluate('(()=>{const el=document.querySelector('+JSON.stringify(selector)+');if(!el)throw new Error("Missing input");Object.getOwnPropertyDescriptor(el.tagName==="TEXTAREA"?HTMLTextAreaElement.prototype:el.tagName==="SELECT"?HTMLSelectElement.prototype:HTMLInputElement.prototype,"value").set.call(el,'+JSON.stringify(value)+');el.dispatchEvent(new Event("input",{bubbles:true}));el.dispatchEvent(new Event("change",{bubbles:true}));})()');await pause();};
+const check=async(expression,message)=>{if(!await evaluate(expression))throw new Error(message);};
+await cdp('Runtime.enable');await cdp('Page.enable');await cdp('Emulation.setDeviceMetricsOverride',{width:1440,height:1000,deviceScaleFactor:1,mobile:false});await cdp('Page.navigate',{url:process.env.LENSORA_URL||'http://127.0.0.1:5174'});await new Promise(r=>setTimeout(r,1600));
+await check('document.querySelectorAll(".creative-tile").length===6','Discovery failed');
+await mkdir('server/data/qa',{recursive:true});
+let shot=await cdp('Page.captureScreenshot',{format:'png'});await writeFile('server/data/qa/desktop.png',Buffer.from(shot.data,'base64'));
+await fill('select[aria-label="City"]','Abuja');await check('document.querySelectorAll(".creative-tile").length===1','City filter failed');await fill('select[aria-label="City"]','');
+await click('View profile');await click('Choose a package');await click('Continue');
+await fill('input[type="date"]','2098-06-15');await fill('input[placeholder^="Street"]','12 Demo Road, Lagos');await fill('textarea','A birthday portrait session');await click('Continue');await evaluate('document.querySelector("input[type=checkbox]").click()');await click('Confirm demo booking');await check('document.body.innerText.includes("You’re booked in.")','Booking confirmation failed');await click('View my booking');await check('document.body.innerText.includes("2098-06-15")','Booking not in dashboard');
+await click('Message creative');await fill('#message-input','Hello, let’s plan the shoot.');await click('Send');await check('document.querySelector(".message-log").innerText.includes("Hello, let’s plan the shoot.")','Message failed');
+await evaluate('document.querySelector(".demo-strip details").open=true');await fill('.demo-strip select','cr-julian-vance');await click('Start production');await click('Deliver sample gallery');
+await evaluate('document.querySelector(".demo-strip details").open=true');await fill('.demo-strip select','client');await click('Open gallery');await click('♡ Save');await check('document.querySelector(".gallery-grid button").getAttribute("aria-pressed")==="true"','Favorite failed');await fill('.review-form textarea','A clear booking experience.');await click('Save demo review');await check('document.body.innerText.includes("Your review has been saved.")','Review failed');
+await cdp('Page.reload');await new Promise(r=>setTimeout(r,900));await click('My bookings');await check('document.body.innerText.includes("2098-06-15")','Refresh persistence failed');
+await cdp('Emulation.setDeviceMetricsOverride',{width:390,height:844,deviceScaleFactor:1,mobile:true});await click('lensoraNG');await check('document.documentElement.scrollWidth<=innerWidth','Mobile horizontal overflow');shot=await cdp('Page.captureScreenshot',{format:'png'});await writeFile('server/data/qa/mobile.png',Buffer.from(shot.data,'base64'));
+await evaluate('document.querySelector(".mobile-toggle").click()');await click('Messages');await check('document.documentElement.scrollWidth<=innerWidth','Messages mobile overflow');
+await evaluate('document.querySelector(".demo-strip details").open=true');await click('Reset my demo');
+if(errors.length)throw new Error(JSON.stringify(errors));console.log('PASS: desktop/mobile, filters, booking, messages, studio delivery, favorites, reviews and refresh persistence.');ws.close();

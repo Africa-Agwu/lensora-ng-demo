@@ -1,0 +1,1006 @@
+{
+  "creatives": [
+    {
+      "id": "cr-julian-vance",
+      "name": "Tobi Adebayo",
+      "handle": "@tobi.adebayo",
+      "title": "High Fashion & Editorial Photographer",
+      "avatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=85",
+      "category": "Editorial",
+      "serviceType": "photography",
+      "skills": [
+        "High Fashion",
+        "Studio Lighting",
+        "Medium Format",
+        "Creative Direction",
+        "Color Retouching"
+      ],
+      "location": {
+        "city": "Lagos",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 4.98,
+      "reviewCount": 78,
+      "completedShoots": 142,
+      "startingPrice": 185000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": true,
+      "bio": "Tobi Adebayo is a fictional editorial creative based in Lagos. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Light is not just illumination; it is narrative architecture. Every frame should feel like a pause in an unspoken cinematic masterpiece.",
+      "gearBag": [
+        {
+          "category": "Cameras",
+          "items": [
+            "Hasselblad H6D-100c",
+            "Leica M11 Rangefinder",
+            "Phase One XF IQ4 150MP"
+          ]
+        },
+        {
+          "category": "Lenses",
+          "items": [
+            "Hasselblad HC 100mm f/2.2",
+            "Leica Noctilux-M 50mm f/0.95 ASPH",
+            "Schneider Kreuznach 80mm LS f/2.8"
+          ]
+        },
+        {
+          "category": "Lighting & Studio",
+          "items": [
+            "Profoto Pro-11 2400 AirTTL",
+            "Briese Focus 140 Parabolic Umbrella",
+            "Broncolor Scoro 3200"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-jv-2",
+          "name": "Essential session",
+          "tagline": "Refined, striking portraits for artists, executives, and luxury personal branding.",
+          "price": 185000,
+          "durationHours": 3,
+          "turnaroundDays": 4,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-jv-rush-2",
+              "name": "Express 48-Hour Delivery",
+              "price": 40000,
+              "description": "Priority queue turnaround for time-sensitive press releases."
+            },
+            {
+              "id": "addon-jv-print",
+              "name": "Custom Hahnemühle Archival Fine Art Box (10 prints)",
+              "price": 35000,
+              "description": "Museum-grade 11x14 cotton rag prints delivered in a linen box."
+            }
+          ]
+        },
+        {
+          "id": "pkg-jv-1",
+          "name": "Full coverage",
+          "tagline": "Ideal for designers, fashion labels, and high-profile magazine features.",
+          "price": 320000,
+          "durationHours": 6,
+          "turnaroundDays": 5,
+          "popular": true,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-jv-rush",
+              "name": "Express 48-Hour Delivery",
+              "price": 60000,
+              "description": "Guaranteed master gallery delivered within 48 hours of shoot wrap."
+            },
+            {
+              "id": "addon-jv-analog",
+              "name": "Medium Format 120mm Film Rolls (5 rolls)",
+              "price": 45000,
+              "description": "Shot on Kodak Portra 400 with lab development & high-res drum scans."
+            },
+            {
+              "id": "addon-jv-stylist",
+              "name": "Wardrobe Stylist & Hair/Makeup Team",
+              "price": 95000,
+              "description": "Full on-set luxury styling team for up to 4 distinct look changes."
+            }
+          ]
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-jv-1",
+          "title": "Editorial — sample 1",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=800&q=80",
+          "category": "Editorial",
+          "year": "2025",
+          "aspect": "portrait"
+        },
+        {
+          "id": "p-jv-2",
+          "title": "Editorial — sample 2",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1490481651871-ab68de25d43d?auto=format&fit=crop&w=800&q=80",
+          "category": "Fashion",
+          "year": "2025",
+          "aspect": "portrait"
+        },
+        {
+          "id": "p-jv-3",
+          "title": "Editorial — sample 3",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1515886657613-9f3515b0c78f?auto=format&fit=crop&w=800&q=80",
+          "category": "Editorial",
+          "year": "2024",
+          "aspect": "portrait"
+        },
+        {
+          "id": "p-jv-4",
+          "title": "Editorial — sample 4",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1529139574466-a303027c1d8b?auto=format&fit=crop&w=800&q=80",
+          "category": "Fashion",
+          "year": "2024",
+          "aspect": "landscape"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    },
+    {
+      "id": "cr-elena-rostova",
+      "name": "Zainab Yusuf",
+      "handle": "@zainab.yusuf",
+      "title": "Director of Photography & Commercial Cinematographer",
+      "avatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1485846234645-a62644f84728?auto=format&fit=crop&w=1600&q=85",
+      "category": "Cinematography",
+      "serviceType": "videography",
+      "skills": [
+        "Cinema Cameras",
+        "Anamorphic Lenses",
+        "Color Grading",
+        "Brand Storytelling",
+        "Drone 6K"
+      ],
+      "location": {
+        "city": "Abuja",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 4.99,
+      "reviewCount": 64,
+      "completedShoots": 98,
+      "startingPrice": 260000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": true,
+      "bio": "Zainab Yusuf is a fictional cinematography creative based in Abuja. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Movement conveys emotion faster than words. Every camera movement must breathe with the cadence of human experience.",
+      "gearBag": [
+        {
+          "category": "Cinema Cameras",
+          "items": [
+            "ARRI Alexa Mini LF",
+            "RED V-Raptor 8K VV",
+            "Sony FX6 Cinema Line"
+          ]
+        },
+        {
+          "category": "Cinema Glass",
+          "items": [
+            "Cooke Anamorphic /i Full Frame Plus Prime Set",
+            "ARRI Signature Primes",
+            "Atlas Orion 2X Anamorphic"
+          ]
+        },
+        {
+          "category": "Stabilization & Sound",
+          "items": [
+            "DJI Ronin 2 Cinema Rig",
+            "EasyRig Vario 5 w/ Stabil",
+            "Sound Devices 833 Mixer with Schoeps Boom"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-er-half",
+          "name": "Essential session",
+          "tagline": "A focused production for high-impact social campaigns and product reveals.",
+          "price": 260000,
+          "durationHours": 4,
+          "turnaroundDays": 7,
+          "deliverables": [
+            "A sample edited film preview",
+            "A planning conversation before your shoot",
+            "Digital delivery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-er-rush",
+              "name": "Express 72-Hour Rough Cut Delivery",
+              "price": 50000,
+              "description": "Review first cut within 3 days."
+            }
+          ]
+        },
+        {
+          "id": "pkg-er-brand",
+          "name": "Full coverage",
+          "tagline": "Complete production of a bespoke 60-90 second cinema-grade brand manifesto.",
+          "price": 480000,
+          "durationHours": 8,
+          "turnaroundDays": 10,
+          "popular": true,
+          "deliverables": [
+            "A sample edited film preview",
+            "A planning conversation before your shoot",
+            "Digital delivery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-er-drone",
+              "name": "Licensed FPV & Heavy-Lift 6K Drone Coverage",
+              "price": 85000,
+              "description": "Licensed aerial cinematographer for sweeping architectural & nature establishing shots."
+            },
+            {
+              "id": "addon-er-teleprompter",
+              "name": "On-set 4K Prompter & Dedicated Audio Engineer",
+              "price": 55000,
+              "description": "Flawless dialogue capture and seamless script reading for founders and brand ambassadors."
+            }
+          ]
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-er-1",
+          "title": "Cinematography — sample 1",
+          "type": "video",
+          "mediaUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1492691527719-9d1e07e534b4?auto=format&fit=crop&w=800&q=80",
+          "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-photographer-taking-pictures-of-a-model-in-a-studio-41480-large.mp4",
+          "category": "Cinematography",
+          "year": "2025",
+          "aspect": "landscape"
+        },
+        {
+          "id": "p-er-2",
+          "title": "Cinematography — sample 2",
+          "type": "video",
+          "mediaUrl": "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1518173946687-a4c8a383392e?auto=format&fit=crop&w=800&q=80",
+          "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-seen-from-the-sky-in-a-sunset-26070-large.mp4",
+          "category": "Commercial & Brand",
+          "year": "2025",
+          "aspect": "landscape"
+        },
+        {
+          "id": "p-er-3",
+          "title": "Cinematography — sample 3",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1508700115892-45ecd05ae2ad?auto=format&fit=crop&w=800&q=80",
+          "category": "Music Videos",
+          "year": "2024",
+          "aspect": "landscape"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    },
+    {
+      "id": "cr-mateo-silva",
+      "name": "Chidi Okafor",
+      "handle": "@chidi.okafor",
+      "title": "Destination Wedding Photographers & Filmmakers",
+      "avatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
+      "category": "Weddings",
+      "serviceType": "hybrid",
+      "skills": [
+        "Destination Weddings",
+        "Documentary Hybrid",
+        "Super 8mm Film",
+        "Emotional Storytelling",
+        "Drone"
+      ],
+      "location": {
+        "city": "Lagos",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 5,
+      "reviewCount": 112,
+      "completedShoots": 180,
+      "startingPrice": 380000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": true,
+      "bio": "Chidi Okafor is a fictional weddings creative based in Lagos. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Weddings should not feel like an endless staged photoshoot. We preserve real laughter, quiet tears, and unscripted intimacy.",
+      "gearBag": [
+        {
+          "category": "Photo & Motion",
+          "items": [
+            "Sony A1 Full Frame (x2)",
+            "Canon EOS R5 C",
+            "Beaulieu 4008 ZM Super 8mm Camera"
+          ]
+        },
+        {
+          "category": "Lenses",
+          "items": [
+            "Sony GM 35mm f/1.4",
+            "Sony GM 50mm f/1.2",
+            "Canon RF 85mm f/1.2L USM"
+          ]
+        },
+        {
+          "category": "Audio & Drone",
+          "items": [
+            "DJI Mavic 3 Cine 5.1K Apple ProRes",
+            "Tentacle Track E 32-bit Float Audio Recorders"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-ms-photo",
+          "name": "Essential session",
+          "tagline": "Pure timeless stills coverage for single-day celebrations and intimate elopements.",
+          "price": 380000,
+          "durationHours": 8,
+          "turnaroundDays": 12,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-ms-engagement",
+              "name": "Golden Hour Elopement or Engagement Session",
+              "price": 70000,
+              "description": "2-hour intimate romantic shoot before the big day."
+            }
+          ]
+        },
+        {
+          "id": "pkg-ms-full",
+          "name": "Full coverage",
+          "tagline": "Comprehensive two-artist coverage for luxury destination multi-day celebrations.",
+          "price": 590000,
+          "durationHours": 10,
+          "turnaroundDays": 14,
+          "popular": true,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-ms-welcome",
+              "name": "Welcome Dinner / Rehearsal Shoot (3 Hours)",
+              "price": 120000,
+              "description": "Photo and film coverage of your pre-wedding sunset cocktails and welcome dinner."
+            },
+            {
+              "id": "addon-ms-album",
+              "name": "Handcrafted Italian Leather Flush Mount Album",
+              "price": 85000,
+              "description": "30-page luxury custom-bound leather wedding album with foil debossing."
+            }
+          ]
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-ms-1",
+          "title": "Weddings — sample 1",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80",
+          "category": "Weddings",
+          "year": "2025",
+          "aspect": "landscape"
+        },
+        {
+          "id": "p-ms-2",
+          "title": "Weddings — sample 2",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=800&q=80",
+          "category": "Weddings",
+          "year": "2025",
+          "aspect": "portrait"
+        },
+        {
+          "id": "p-ms-3",
+          "title": "Weddings — sample 3",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=800&q=80",
+          "category": "Weddings",
+          "year": "2024",
+          "aspect": "landscape"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    },
+    {
+      "id": "cr-kai-tanaka",
+      "name": "Femi Adewale",
+      "handle": "@femi.adewale",
+      "title": "Architectural, Drone & Automotive Visual Artist",
+      "avatar": "https://images.unsplash.com/photo-1506794778202-cad84cf45f1d?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85",
+      "category": "Drone & Aerial",
+      "serviceType": "hybrid",
+      "skills": [
+        "Heavy Lift Drone",
+        "Automotive Tracking",
+        "Architectural Stills",
+        "Twilight Long Exposures",
+        "Commercial Aerials"
+      ],
+      "location": {
+        "city": "Ibadan",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 4.96,
+      "reviewCount": 52,
+      "completedShoots": 110,
+      "startingPrice": 340000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": true,
+      "bio": "Femi Adewale is a fictional drone & aerial creative based in Ibadan. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Perspective shifts consciousness. When you elevate the viewpoint beyond ordinary sight, architecture and motion reveal their secret geometry.",
+      "gearBag": [
+        {
+          "category": "Drones & Aerial",
+          "items": [
+            "DJI Inspire 3 with Zenmuse X9-8K Air",
+            "Custom FPV Cinema Drone with RED Komodo-X",
+            "DJI Mavic 3 Pro Cine"
+          ]
+        },
+        {
+          "category": "Architectural Stills",
+          "items": [
+            "Nikon Z9 with PC NIKKOR 19mm f/4E ED Tilt-Shift",
+            "Sony A7R V with 24mm Tilt-Shift"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-kt-aerial",
+          "name": "Essential session",
+          "tagline": "Precision 8K aerials and tilt-shift architectural portfolio for luxury developments.",
+          "price": 340000,
+          "durationHours": 6,
+          "turnaroundDays": 5,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-kt-fpv",
+              "name": "FPV Interior Flythrough Experience",
+              "price": 75000,
+              "description": "Micro-drone one-shot flythrough from exterior terrace through interior corridors."
+            }
+          ]
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-kt-1",
+          "title": "Drone & Aerial — sample 1",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1503899036084-c55cdd92da26?auto=format&fit=crop&w=800&q=80",
+          "category": "Drone & Aerial",
+          "year": "2025",
+          "aspect": "landscape"
+        },
+        {
+          "id": "p-kt-2",
+          "title": "Drone & Aerial — sample 2",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1503376780353-7e6692767b70?auto=format&fit=crop&w=800&q=80",
+          "category": "Commercial & Brand",
+          "year": "2025",
+          "aspect": "landscape"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    },
+    {
+      "id": "cr-amara-oke",
+      "name": "Amara Okeke",
+      "handle": "@amara.okeke",
+      "title": "Celebrity Portrait & Music Video Visualist",
+      "avatar": "https://images.unsplash.com/photo-1531746020798-e6953c6e8e04?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=85",
+      "category": "Portraits",
+      "serviceType": "hybrid",
+      "skills": [
+        "Skin Retouching",
+        "Rich Melanin Grading",
+        "Celebrity Stills",
+        "Bold Color Palettes",
+        "Music Video Direction"
+      ],
+      "location": {
+        "city": "Lagos",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 4.97,
+      "reviewCount": 47,
+      "completedShoots": 84,
+      "startingPrice": 220000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": false,
+      "bio": "Amara Okeke is a fictional portraits creative based in Lagos. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Human skin is a living canvas reflecting spirit, ancestry, and power. My work honors depth, glow, and authentic presence.",
+      "gearBag": [
+        {
+          "category": "Camera & Glass",
+          "items": [
+            "Canon EOS R5 II",
+            "Canon RF 50mm f/1.2L",
+            "Canon RF 135mm f/1.8L IS"
+          ]
+        },
+        {
+          "category": "Studio Lighting",
+          "items": [
+            "Elinchrom FIVE Monolights",
+            "Deep Silver Umbrella with Diffuser",
+            "Nanlite Forza 500B LED Spot"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-ao-portrait",
+          "name": "Essential session",
+          "tagline": "Tailored luxury portrait session with dedicated skin-tone master retouching.",
+          "price": 220000,
+          "durationHours": 4,
+          "turnaroundDays": 4,
+          "popular": true,
+          "deliverables": [
+            "A selection of edited digital images",
+            "A planning conversation before your shoot",
+            "Digital gallery after the listed turnaround"
+          ],
+          "addOns": [
+            {
+              "id": "addon-ao-rush",
+              "name": "24-Hour Urgent Press Turnaround",
+              "price": 50000,
+              "description": "Top 5 selects delivered in 24 hours."
+            }
+          ]
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-ao-1",
+          "title": "Portraits — sample 1",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=800&q=80",
+          "category": "Portraits",
+          "year": "2025",
+          "aspect": "portrait"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    },
+    {
+      "id": "cr-soren-lind",
+      "name": "Seyi Bakare",
+      "handle": "@seyi.bakare",
+      "title": "Nordic Minimalist & Luxury Brand Filmmaker",
+      "avatar": "https://images.unsplash.com/photo-1500648767791-00dcc994a43e?auto=format&fit=crop&w=400&q=80",
+      "coverImage": "https://images.unsplash.com/photo-1441974231531-c6227db76b6e?auto=format&fit=crop&w=1600&q=85",
+      "category": "Commercial & Brand",
+      "serviceType": "videography",
+      "skills": [
+        "Minimalist Aesthetic",
+        "Product Cinematography",
+        "Macro 4K",
+        "Atmospheric Natural Light"
+      ],
+      "location": {
+        "city": "Port Harcourt",
+        "country": "Nigeria",
+        "availableForTravel": true
+      },
+      "rating": 4.95,
+      "reviewCount": 39,
+      "completedShoots": 65,
+      "startingPrice": 360000,
+      "currency": "NGN",
+      "verified": false,
+      "featured": false,
+      "bio": "Seyi Bakare is a fictional commercial & brand creative based in Port Harcourt. Explore sample work and packages, then book a demo shoot.",
+      "philosophy": "Subtlety speaks louder than noise. The texture of linen, the sweep of a second hand, the breath of Scandinavian wind.",
+      "gearBag": [
+        {
+          "category": "Cinema",
+          "items": [
+            "RED Komodo-X 6K",
+            "Laowa 24mm f/14 2X Macro Probe Lens",
+            "Zeiss Supreme Primes"
+          ]
+        }
+      ],
+      "awards": [],
+      "socials": {},
+      "packages": [
+        {
+          "id": "pkg-sl-product",
+          "name": "Essential session",
+          "tagline": "High-speed macro and moody cinema for premium goods, horology, and fragrances.",
+          "price": 360000,
+          "durationHours": 8,
+          "turnaroundDays": 8,
+          "deliverables": [
+            "A sample edited film preview",
+            "A planning conversation before your shoot",
+            "Digital delivery after the listed turnaround"
+          ],
+          "addOns": []
+        }
+      ],
+      "portfolio": [
+        {
+          "id": "p-sl-1",
+          "title": "Commercial & Brand — sample 1",
+          "type": "image",
+          "mediaUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=1600&q=85",
+          "thumbnailUrl": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?auto=format&fit=crop&w=800&q=80",
+          "category": "Commercial & Brand",
+          "year": "2025",
+          "aspect": "landscape"
+        }
+      ],
+      "reviews": [],
+      "availabilitySchedule": {
+        "workingDays": [
+          0,
+          1,
+          2,
+          3,
+          4,
+          5,
+          6
+        ],
+        "blackoutDates": [],
+        "acceptingBookings": true
+      }
+    }
+  ],
+  "bookings": [
+    {
+      "id": "bk-101",
+      "bookingReference": "LEN-89421",
+      "creativeId": "cr-julian-vance",
+      "creativeName": "Tobi Adebayo",
+      "creativeAvatar": "https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80",
+      "creativeCategory": "Editorial",
+      "clientId": "usr-sophia-reed",
+      "clientName": "Ada Johnson",
+      "clientEmail": "ada@example.test",
+      "clientPhone": "+2348012345678",
+      "packageId": "pkg-jv-1",
+      "packageName": "Full coverage",
+      "packageDuration": 6,
+      "selectedAddOns": [
+        {
+          "id": "addon-jv-rush",
+          "name": "Express 48-Hour Delivery",
+          "price": 600
+        },
+        {
+          "id": "addon-jv-analog",
+          "name": "Medium Format 120mm Film Rolls (5 rolls)",
+          "price": 450
+        }
+      ],
+      "shootDate": "2026-12-14",
+      "timeSlot": "10:00 AM - 04:00 PM",
+      "location": {
+        "type": "studio",
+        "address": "Sample studio, Lagos",
+        "city": "Lagos"
+      },
+      "shootType": "Demo Editorial shoot",
+      "creativeBrief": "Sample booking. Try messaging the creative or advancing the shoot in the studio view.",
+      "moodboardLinks": [],
+      "pricing": {
+        "basePrice": 320000,
+        "addOnsTotal": 105000,
+        "serviceFee": 15000,
+        "tax": 22000,
+        "depositPaid": 150000,
+        "totalAmount": 462000,
+        "balanceRemaining": 312000,
+        "paymentStatus": "deposit_paid"
+      },
+      "status": "confirmed",
+      "createdAt": "2026-11-18T14:32:00Z",
+      "timeline": [
+        {
+          "timestamp": "2026-12-14",
+          "title": "Demo booking created",
+          "description": "Payment simulation only. No money collected.",
+          "completed": true
+        }
+      ]
+    },
+    {
+      "id": "bk-102",
+      "bookingReference": "LEN-76203",
+      "creativeId": "cr-elena-rostova",
+      "creativeName": "Zainab Yusuf",
+      "creativeAvatar": "https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80",
+      "creativeCategory": "Cinematography",
+      "clientId": "usr-sophia-reed",
+      "clientName": "Ada Johnson",
+      "clientEmail": "ada@example.test",
+      "clientPhone": "+2348012345678",
+      "packageId": "pkg-er-brand",
+      "packageName": "Full coverage",
+      "packageDuration": 8,
+      "selectedAddOns": [
+        {
+          "id": "addon-er-drone",
+          "name": "Licensed FPV & Heavy-Lift 6K Drone Coverage",
+          "price": 850
+        }
+      ],
+      "shootDate": "2026-11-10",
+      "timeSlot": "08:00 AM - 05:00 PM",
+      "location": {
+        "type": "studio",
+        "address": "Sample studio, Abuja",
+        "city": "Abuja"
+      },
+      "shootType": "Demo Cinematography shoot",
+      "creativeBrief": "Sample booking. Try messaging the creative or advancing the shoot in the studio view.",
+      "pricing": {
+        "basePrice": 480000,
+        "addOnsTotal": 85000,
+        "serviceFee": 20000,
+        "tax": 28000,
+        "depositPaid": 613000,
+        "totalAmount": 613000,
+        "balanceRemaining": 0,
+        "paymentStatus": "paid_in_full"
+      },
+      "status": "in_production",
+      "createdAt": "2026-10-25T11:00:00Z",
+      "timeline": [
+        {
+          "timestamp": "2026-11-10",
+          "title": "Demo booking created",
+          "description": "Payment simulation only. No money collected.",
+          "completed": true
+        }
+      ],
+      "moodboardLinks": []
+    },
+    {
+      "id": "bk-103",
+      "bookingReference": "LEN-55109",
+      "creativeId": "cr-mateo-silva",
+      "creativeName": "Chidi Okafor",
+      "creativeAvatar": "https://images.unsplash.com/photo-1522075469751-3a6694fb2f61?auto=format&fit=crop&w=400&q=80",
+      "creativeCategory": "Weddings",
+      "clientId": "usr-sophia-reed",
+      "clientName": "Ada Johnson",
+      "clientEmail": "ada@example.test",
+      "clientPhone": "+2348012345678",
+      "packageId": "pkg-ms-full",
+      "packageName": "Full coverage",
+      "packageDuration": 10,
+      "selectedAddOns": [
+        {
+          "id": "addon-ms-album",
+          "name": "Handcrafted Italian Leather Flush Mount Album",
+          "price": 850
+        }
+      ],
+      "shootDate": "2026-09-18",
+      "timeSlot": "01:00 PM - 11:00 PM",
+      "location": {
+        "type": "studio",
+        "address": "Sample studio, Lagos",
+        "city": "Lagos"
+      },
+      "shootType": "Demo Weddings shoot",
+      "creativeBrief": "Sample booking. Try messaging the creative or advancing the shoot in the studio view.",
+      "pricing": {
+        "basePrice": 590000,
+        "addOnsTotal": 85000,
+        "serviceFee": 25000,
+        "tax": 30000,
+        "depositPaid": 730000,
+        "totalAmount": 730000,
+        "balanceRemaining": 0,
+        "paymentStatus": "paid_in_full"
+      },
+      "status": "gallery_delivered",
+      "createdAt": "2026-07-12T09:00:00Z",
+      "timeline": [
+        {
+          "timestamp": "2026-09-18",
+          "title": "Demo booking created",
+          "description": "Payment simulation only. No money collected.",
+          "completed": true
+        }
+      ],
+      "gallery": {
+        "status": "delivered",
+        "title": "Ada’s sample gallery",
+        "coverPhoto": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
+        "deliveredAt": "2026-10-02",
+        "videos": [
+          {
+            "id": "vid-del-1",
+            "title": "Cinematic 4K Wedding Highlight Film",
+            "videoUrl": "https://assets.mixkit.co/videos/preview/mixkit-set-of-plateaus-seen-from-the-sky-in-a-sunset-26070-large.mp4",
+            "duration": "8:42 min",
+            "thumbnail": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=800&q=80"
+          }
+        ],
+        "photos": [
+          {
+            "id": "gp-1",
+            "title": "The Balcony Kiss over Como Waters",
+            "url": "https://images.unsplash.com/photo-1519741497674-611481863552?auto=format&fit=crop&w=1600&q=85",
+            "favorite": true
+          },
+          {
+            "id": "gp-2",
+            "title": "Bridal Portrait in Chantilly Lace",
+            "url": "https://images.unsplash.com/photo-1583939003579-730e3918a45a?auto=format&fit=crop&w=1600&q=85",
+            "favorite": true
+          },
+          {
+            "id": "gp-3",
+            "title": "Twilight Garden Dance under Festoon Bulbs",
+            "url": "https://images.unsplash.com/photo-1469371670807-013ccf25f16a?auto=format&fit=crop&w=1600&q=85",
+            "favorite": false
+          },
+          {
+            "id": "gp-4",
+            "title": "Wooden Riva Boat Crossing",
+            "url": "https://images.unsplash.com/photo-1509631179647-0177331693ae?auto=format&fit=crop&w=1600&q=85",
+            "favorite": true
+          },
+          {
+            "id": "gp-5",
+            "title": "Exchange of Vows at the Loggia",
+            "url": "https://images.unsplash.com/photo-1511285560929-80b456fea0bc?auto=format&fit=crop&w=1600&q=85",
+            "favorite": false
+          },
+          {
+            "id": "gp-6",
+            "title": "Champagne Tower Celebration",
+            "url": "https://images.unsplash.com/photo-1520854221256-17451cc331bf?auto=format&fit=crop&w=1600&q=85",
+            "favorite": true
+          }
+        ]
+      },
+      "moodboardLinks": []
+    }
+  ],
+  "messages": []
+}

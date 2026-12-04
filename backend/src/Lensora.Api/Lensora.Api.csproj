@@ -1,0 +1,41 @@
+<Project Sdk="Microsoft.NET.Sdk.Web">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="Microsoft.AspNetCore.OpenApi" Version="10.0.13" />
+    <PackageReference Include="Swashbuckle.AspNetCore.SwaggerUI" Version="11.0.1" />
+    <PackageReference Include="WolverineFx" Version="6.65.1" />
+    <PackageReference Include="WolverineFx.Http" Version="6.65.1" />
+    <PackageReference Include="WolverineFx.RuntimeCompilation" Version="6.65.1" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\Lensora.Infrastructure\Lensora.Infrastructure.csproj" />
+    <ProjectReference Include="..\Lensora.SharedKernel\Lensora.SharedKernel.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Identity\Lensora.Modules.Identity.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Studios\Lensora.Modules.Studios.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Services\Lensora.Modules.Services.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Availability\Lensora.Modules.Availability.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Discovery\Lensora.Modules.Discovery.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Bookings\Lensora.Modules.Bookings.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Payments\Lensora.Modules.Payments.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Messaging\Lensora.Modules.Messaging.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Galleries\Lensora.Modules.Galleries.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Reviews\Lensora.Modules.Reviews.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Subscriptions\Lensora.Modules.Subscriptions.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Notifications\Lensora.Modules.Notifications.csproj" />
+    <ProjectReference Include="..\Lensora.Modules\Administration\Lensora.Modules.Administration.csproj" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <None Include="..\..\..\server\seed.json" Link="seed.json">
+      <CopyToOutputDirectory>PreserveNewest</CopyToOutputDirectory>
+    </None>
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,70 @@
+stages:
+  - lint
+  - build
+  - test
+  - package
+
+variables:
+  DOTNET_VERSION: "10.0"
+  NODE_VERSION: "24"
+  DOCKER_DRIVER: overlay2
+
+# Lint stage
+lint:frontend:
+  stage: lint
+  image: node:24-alpine
+  before_script:
+    - npm ci
+  script:
+    - npm run lint
+
+# Build stage
+build:backend:
+  stage: build
+  image: mcr.microsoft.com/dotnet/sdk:10.0
+  script:
+    - dotnet restore backend/Lensora.slnx
+    - dotnet build backend/Lensora.slnx --no-restore -c Release
+  artifacts:
+    paths:
+      - backend/**/bin/
+      - backend/**/obj/
+    expire_in: 1 hour
+
+build:frontend:
+  stage: build
+  image: node:24-alpine
+  before_script:
+    - npm ci
+  script:
+    - npm run build
+  artifacts:
+    paths:
+      - dist/
+    expire_in: 1 day
+
+# Test stage
+test:backend:
+  stage: test
+  image: mcr.microsoft.com/dotnet/sdk:10.0
+  dependencies:
+    - build:backend
+  script:
+    - dotnet test backend/Lensora.slnx --no-build -c Release --logger "junit;LogFilePath=test-results.xml"
+  artifacts:
+    when: always
+    reports:
+      junit: test-results.xml
+
+# Package stage (build container image on main branch or tags)
+package:docker:
+  stage: package
+  image: docker:27-cli
+  services:
+    - docker:27-dind
+  rules:
+    - if: '$CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH'
+    - if: '$CI_COMMIT_TAG'
+  script:
+    - docker build -t $CI_REGISTRY_IMAGE:$CI_COMMIT_SHA -f backend/src/Lensora.Api/Dockerfile .
+    - echo "Docker image built successfully"

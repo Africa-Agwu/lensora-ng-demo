@@ -1,0 +1,1 @@
+export function Footer(){return <footer className="simple-footer"><strong>lensora</strong><span>Find your creative. Make something worth keeping.</span><small>Nigerian marketplace demo · Sample content · Payments simulated</small></footer>;}

@@ -1,0 +1,43 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <TargetFramework>net10.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <IsPackable>false</IsPackable>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <PackageReference Include="coverlet.collector" Version="6.0.4" />
+    <PackageReference Include="FluentAssertions" Version="8.11.0" />
+    <PackageReference Include="Microsoft.AspNetCore.Mvc.Testing" Version="10.0.0" />
+    <PackageReference Include="Microsoft.EntityFrameworkCore.Sqlite" Version="10.0.0" />
+    <PackageReference Include="Microsoft.NET.Test.Sdk" Version="17.14.1" />
+    <PackageReference Include="xunit" Version="2.9.3" />
+    <PackageReference Include="xunit.runner.visualstudio" Version="3.1.4" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <Using Include="Xunit" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <ProjectReference Include="..\..\src\Lensora.Api\Lensora.Api.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Infrastructure\Lensora.Infrastructure.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.SharedKernel\Lensora.SharedKernel.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Identity\Lensora.Modules.Identity.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Studios\Lensora.Modules.Studios.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Services\Lensora.Modules.Services.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Availability\Lensora.Modules.Availability.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Discovery\Lensora.Modules.Discovery.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Bookings\Lensora.Modules.Bookings.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Payments\Lensora.Modules.Payments.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Messaging\Lensora.Modules.Messaging.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Galleries\Lensora.Modules.Galleries.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Reviews\Lensora.Modules.Reviews.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Subscriptions\Lensora.Modules.Subscriptions.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Notifications\Lensora.Modules.Notifications.csproj" />
+    <ProjectReference Include="..\..\src\Lensora.Modules\Administration\Lensora.Modules.Administration.csproj" />
+  </ItemGroup>
+
+</Project>

@@ -1,0 +1,25 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/Lensora.Api/Lensora.Api.csproj" />
+    <Project Path="src/Lensora.Infrastructure/Lensora.Infrastructure.csproj" />
+    <Project Path="src/Lensora.SharedKernel/Lensora.SharedKernel.csproj" />
+    <Project Path="src/Lensora.Modules/Identity/Lensora.Modules.Identity.csproj" />
+    <Project Path="src/Lensora.Modules/Studios/Lensora.Modules.Studios.csproj" />
+    <Project Path="src/Lensora.Modules/Services/Lensora.Modules.Services.csproj" />
+    <Project Path="src/Lensora.Modules/Availability/Lensora.Modules.Availability.csproj" />
+    <Project Path="src/Lensora.Modules/Discovery/Lensora.Modules.Discovery.csproj" />
+    <Project Path="src/Lensora.Modules/Bookings/Lensora.Modules.Bookings.csproj" />
+    <Project Path="src/Lensora.Modules/Payments/Lensora.Modules.Payments.csproj" />
+    <Project Path="src/Lensora.Modules/Messaging/Lensora.Modules.Messaging.csproj" />
+    <Project Path="src/Lensora.Modules/Galleries/Lensora.Modules.Galleries.csproj" />
+    <Project Path="src/Lensora.Modules/Reviews/Lensora.Modules.Reviews.csproj" />
+    <Project Path="src/Lensora.Modules/Subscriptions/Lensora.Modules.Subscriptions.csproj" />
+    <Project Path="src/Lensora.Modules/Notifications/Lensora.Modules.Notifications.csproj" />
+    <Project Path="src/Lensora.Modules/Administration/Lensora.Modules.Administration.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/Lensora.ArchitectureTests/Lensora.ArchitectureTests.csproj" />
+    <Project Path="tests/Lensora.IntegrationTests/Lensora.IntegrationTests.csproj" />
+    <Project Path="tests/Lensora.UnitTests/Lensora.UnitTests.csproj" />
+  </Folder>
+</Solution>
