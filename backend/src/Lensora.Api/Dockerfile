@@ -39,10 +39,9 @@ WORKDIR /app
 ENV ASPNETCORE_URLS=http://+:8080 \
     ASPNETCORE_ENVIRONMENT=Production
 
-RUN adduser --disabled-password --home /app --gecos '' lensora && chown -R lensora:lensora /app
-USER lensora
+USER app
 
-COPY --from=build /app/publish .
+COPY --from=build --chown=app:app /app/publish .
 
 EXPOSE 8080
 
